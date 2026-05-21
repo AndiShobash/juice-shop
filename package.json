@@ -239,5 +239,14 @@
     "arm64",
     "arm"
   ],
-  "heroku-run-build-script": true
+  "heroku-run-build-script": true,
+  "overrides": {
+    "socket.io-parser": "4.2.6",
+    "engine.io-client": {
+      "ws": "7.5.10"
+    },
+    "engine.io": {
+      "ws": "7.5.10"
+    }
+  }
 }
